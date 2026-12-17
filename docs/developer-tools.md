@@ -35,3 +35,14 @@ The July 19, 2026 Windows launch patch added visible startup diagnostics. The pa
 ## Delta4Bravo
 
 The Phase 3 changelog records storage and identity working together under the same access rules. A clean build passed 127 host assertions and all 20 required test categories. The earlier virtual firmware check also passed again, with 21 host checks and 28 firmware checks. These are component and emulator results.
+
+
+The [phase history](delta4bravo.md) follows those checks through phase 16 and explains why phase 17 remained blocked.
+
+## monarh · July 13, 2026
+
+Nine Windows C++ release targets built and all nine CTest cases passed. A separate review checked the syntax of 29 Python files. The desktop test opened a node editor with seven nodes and six connections. The v0.3 package passed verification and a simulation run. The syntax, interface and simulation checks each covered a different part of the tool.
+
+## Game performance recorder · December 17, 2026
+
+The Windows recorder samples processor load, memory use and NVIDIA sensor readings. A player can mark a slowdown and save the surrounding samples for comparison. A first run saved 63 samples and closed normally. An in-game capture is still needed to test whether a marked slowdown lines up with a resource limit.

@@ -2,6 +2,8 @@
 
 [Portfolio](../README.md) · [Development timeline](development-timeline.md)
 
+The [production notes](game-production.md) follow the earlier Windows Trilogy, the three Cold Relay prototypes and the artwork checks behind several builds.
+
 ## Torrak
 
 On August 9, 2026, the first Windows build passed its self-test and a short runtime check after fixes to compilation and map loading. The August 10 report covers the twelfth milestone. A new content check ran alongside the build and runtime tests. The executable started from the project root and closed normally. The campaign work was still at the foundation stage.

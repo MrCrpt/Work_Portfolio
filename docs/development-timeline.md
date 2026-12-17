@@ -6,10 +6,14 @@ This is a dated account of the work I can document, not a reconstructed Git hist
 
 | Period | Development record | Result |
 | --- | --- | --- |
+| April 27, 2026 | [Realm Core](realm-lotus-milestones.md) | Tested a controlled extension to the command registry alongside basic file operations. |
 | May 2026 | [Realm and Armor](realm-lotus-milestones.md) | Early hosted desktop work and a separate native boot track. |
 | June 2026 | [Opium Malice](opium-malice-devlog.md) | Defined the single-player dungeon RPG and narrowed its first playable to a town–dungeon–save loop. |
 | June–July 2026 | [AbyssalMaliceEngine Studio](developer-tools.md) | Seven checks passed for the guided development environment. A July verification also covered package manifests and the release self-test. |
 | July 2026 | [Forge Command Center](developer-tools.md#opiummalice-forge-command-center--july-2026) | Packaged a Windows-first project organizer with non-destructive recommendations; Windows compilation remained unverified. |
+| July 9–13, 2026 | [Cold Relay and MenaceBox](game-production.md) | Checked the safehouse systems, Windows interfaces and packaging of the three-game Trilogy. |
+| July 13, 2026 | [monarh](developer-tools.md) | Built nine release targets, passed nine native tests and opened the node editor. |
+| July 2026 | [Delta4Bravo](delta4bravo.md) | Verified the first 16 phases. Outstanding deployment checks kept phase 17 open. |
 | July 19–27, 2026 | [Windows tools](developer-tools.md) and [BT Lotus](realm-lotus-milestones.md) | Workstation launch tests and the Lotus wake-recovery integration run passed. |
 | August 2026 | [Opium Malice](opium-malice-devlog.md) and [Lotus](realm-lotus-milestones.md) | Windows/Raylib build work, story and sprite production, and experiments with a bounded browser co-pilot. |
 | August 10, 2026 | [Windows game builds](game-verification.md) | Torrak and Operation Cold Relay passed their Windows build checks. Opium Malice had separate terminal, Godot and Windows graphics tests. |

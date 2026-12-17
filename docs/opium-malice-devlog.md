@@ -26,6 +26,12 @@ The Windows build report records three separate runs. The earlier Raylib linker 
 
 The terminal release notes describe four classes and deterministic generation through floor 10,000. The recorded checks cover a sample of gameplay. Full-depth playtesting remains unverified.
 
+### What the terminal checks caught
+
+The 1.0.0 release matched a 14-file manifest and passed a second check after extraction. Scripted play completed, and the game exited cleanly when redirected input ended. The self-test covered class selection, combat, descent, loading a valid save, rejecting a damaged one and enforcing the floor limit. The boundary test alone cannot establish how many floors a player completed.
+
+[More production checks across the games](game-production.md)
+
 ## What I’d show next
 
 The next walkthrough should show one character leaving town, finishing an encounter, returning with loot and resuming the same save after a restart.

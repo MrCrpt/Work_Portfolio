@@ -6,10 +6,11 @@
 
 The project began with two ideas: a desktop environment with clear control over system actions, and a co-pilot that could explain the system without becoming its administrator. The Realm design records describe three rules: deny by default, audit requests, and route privileged actions through one controlled path. Lotus was designed to observe and suggest; the user keeps the controls.
 
-The earliest build milestone documented here is May 2026. Dates refer to recorded project work, not Git commit dates.
+The earliest build milestone documented here is April 2026. Dates refer to recorded project work, not Git commit dates.
 
 | When | Milestone | What changed |
 | --- | --- | --- |
+| April 27, 2026 | Realm Core command registry | Core read and wrote files, listed commands and registered a supported operation after a clearance check. New entries could only select behaviour already implemented in Core. |
 | May 2026 | Realm V8 and Armor | The Windows-hosted Armor desktop and the native BIOS/ISO work were treated as separate tracks. The early Armor repair report recorded successful source and packaged launches. |
 | July 27, 2026 | Lotus 0.2.2 | The wake-recovery build passed 27 tests and a live integration run with a temporary audit trail. A spoken wake phrase still needed confirmation. |
 | August 1, 2026 | Lotus Desktop 0.3.0 | Local enrollment, sign-in and audio controls reached the desktop. The build report records 39 passing tests and a generated speech sample transcribed offline. |
@@ -32,6 +33,10 @@ The earliest build milestone documented here is May 2026. Dates refer to recorde
 **Earlier package series.** The separate Windows Hosted 1.3.1 package report records 22 IDE views and five shell views passing their rendering checks. Both packaged interfaces opened, responded and closed normally. That version belongs to an earlier packaging series.
 
 **Native Realm** is a separate development track. Booting an image in a VM is not proof of a physical-hardware boot, and it does not mean the Windows-hosted Lotus experience runs on native Realm. Neither is marked complete here.
+
+## Restoring the Windows build · December 17, 2026
+
+A restored working copy reached the Windows sign-in screen and passed **123 automated tests across 18 suites**. All eight shell routes opened, refreshed and returned home. The 14 hosted checks included handling missing knowledge, a broken audit trail and denied operations. The desktop test signed in with a temporary account, retrieved an offline passage, opened multiple drafts and checked the editor after locking. The local speech and language-model tests have their own recorded results. A live microphone conversation still needs a separate demonstration.
 
 ## Next milestones
 
