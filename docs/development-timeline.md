@@ -8,12 +8,18 @@ This is a dated account of the work I can document, not a reconstructed Git hist
 | --- | --- | --- |
 | May 2026 | [Realm and Armor](realm-lotus-milestones.md) | Early hosted desktop work and a separate native boot track. |
 | June 2026 | [Opium Malice](opium-malice-devlog.md) | Defined the single-player dungeon RPG and narrowed its first playable to a town–dungeon–save loop. |
+| June–July 2026 | [AbyssalMaliceEngine Studio](developer-tools.md) | Seven checks passed for the guided development environment. A July verification also covered package manifests and the release self-test. |
 | July 2026 | [Forge Command Center](developer-tools.md#opiummalice-forge-command-center--july-2026) | Packaged a Windows-first project organizer with non-destructive recommendations; Windows compilation remained unverified. |
+| July 19–27, 2026 | [Windows tools](developer-tools.md) and [BT Lotus](realm-lotus-milestones.md) | Workstation launch tests and the Lotus wake-recovery integration run passed. |
 | August 2026 | [Opium Malice](opium-malice-devlog.md) and [Lotus](realm-lotus-milestones.md) | Windows/Raylib build work, story and sprite production, and experiments with a bounded browser co-pilot. |
+| August 10, 2026 | [Windows game builds](game-verification.md) | Torrak and Operation Cold Relay passed their Windows build checks. Opium Malice had separate terminal, Godot and Windows graphics tests. |
+| August 12, 2026 | [Native Realm](realm-lotus-milestones.md) | A clean kernel and ISO build reached an interactive shell in QEMU. |
 | November 2026 | [Realm and Lotus](realm-lotus-milestones.md) | Returned the focus to the core platform and development tools while keeping game work in a separate track. |
+| November 25, 2026 | [Lotus Observer](realm-lotus-milestones.md) | The Core and standalone briefings both handled missing knowledge safely. |
 | December 2026 | [Abyssal Reliquary](developer-tools.md#abyssal-reliquary--december-2026) | Playtested and repaired the terminal RPG. The planned Unity version remained separate. |
 | December 2026 | [Project Desk and hosted recovery](developer-tools.md#bt-lotus-project-desk--december-2026) | Reorganized the workspace, repaired Lotus Desktop, and tested local inference. |
 | December 17, 2026 | [Realm + Lotus 0.9.0](realm-lotus-milestones.md) | Reported working Windows prototype with offline chat and spoken briefings; native boot verified separately in a VM. |
+| December 17, 2026 | [Realm + Lotus 1.0.0](realm-lotus-milestones.md) | Verified local reference lookup, tabbed editing, draft persistence and access recovery. |
 
 ## Next evidence to capture
 

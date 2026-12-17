@@ -23,3 +23,15 @@
 **Why:** Recover a usable development workspace before trying to extend the assistant.
 
 **What was delivered:** A project organization toolkit and a subsequent Lotus Desktop 0.5.x repair pass. The local model test and shared launcher work led into the [Realm + Lotus hosted milestones](realm-lotus-milestones.md).
+
+## AbyssalMaliceEngine Studio
+
+The June 17, 2026 verification recorded seven passing tests, an engine self-test and a desktop smoke run. The tool guides users through building and correcting C++ projects. A July 18 package check covered project metadata, package manifests, safety checks and the release self-test.
+
+## OtoskhaValiumPrada 1.0.1
+
+The July 19, 2026 Windows launch patch added visible startup diagnostics. The packaged workstation opened from its portable folder. The team recorded 44 passing regression tests, 150 checks over ten integration runs, and a walkthrough of all 12 tabs that exited normally.
+
+## Delta4Bravo
+
+The Phase 3 changelog records storage and identity working together under the same access rules. A clean build passed 127 host assertions and all 20 required test categories. The earlier virtual firmware check also passed again, with 21 host checks and 28 firmware checks. These are component and emulator results.

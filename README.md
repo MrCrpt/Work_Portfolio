@@ -12,17 +12,21 @@ Create a character, take your first oath, and descend through 13 realms. The off
 [Project & playtest notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io download (restricted access)](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
 
 ### Opium Malice
-**Prototype · Retro dungeon RPG**
+**Windows prototypes · Retro dungeon RPG**
 
-The first playable focuses on one loop: leave town, descend into the dungeon, bring back loot, and save your progress. Windows/Raylib build work is documented; a full Windows playthrough is not yet verified.
+The first playable follows a trip from town into the dungeon and back with loot. The terminal, Godot and Windows graphics builds passed separate launch checks. A full save-and-resume playthrough remains unverified.
 
 [Opium Malice devlog](docs/opium-malice-devlog.md)
 
+### Other tested prototypes
+
+[Torrak, Operation Cold Relay and MenaceBox](docs/game-verification.md) have recorded build, gameplay or rendering checks.
+
 ## Systems & developer tools
 
-- **[Profaintane Realm OS + BT Lotus](docs/realm-lotus-milestones.md)** — A Windows-hosted desktop with an offline AI co-pilot. The separate native OS has booted in a VM.
+- **[Profaintane Realm OS + BT Lotus](docs/realm-lotus-milestones.md)** — A Windows-hosted desktop with an offline co-pilot, searchable atlas and tabbed draft editor. The separate native OS has booted in a VM.
 - **[Forge Command Center](docs/developer-tools.md#opiummalice-forge-command-center--july-2026)** — A Windows-first C# prototype for finding, checking, and organizing development projects.
-
+- **[Windows tools and systems](docs/developer-tools.md)** — Build and test results for AbyssalMaliceEngine Studio, OtoskhaValiumPrada and Delta4Bravo.
 - **[Profaintane Zomboid Workbench](docs/zomboid-workbench.md)** — A private Windows companion for pre-launch mod checks, Steam dependency assistance, and verified world backups.
 
 [Development timeline](docs/development-timeline.md)

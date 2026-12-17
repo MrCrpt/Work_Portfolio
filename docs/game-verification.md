@@ -1,0 +1,19 @@
+# Game prototype checks
+
+[Portfolio](../README.md) · [Development timeline](development-timeline.md)
+
+## Torrak
+
+On August 9, 2026, the first Windows build passed its self-test and a short runtime check after fixes to compilation and map loading. The August 10 report covers the twelfth milestone. A new content check ran alongside the build and runtime tests. The executable started from the project root and closed normally. The campaign work was still at the foundation stage.
+
+## Operation Cold Relay
+
+The August 10, 2026 Windows report records a passing route test, input mapping check and release package review. Both the development and packaged builds opened and closed successfully. Physical controller testing and later chapters remained open.
+
+## MenaceBox 1.4
+
+The release notes record 21 gameplay profiles, 21 sprite manifests and 90 distinct structure sprites checked. All 21 graphical modules and all 21 classic modules passed. A browser test at 1672 × 941 found no layout overflow or console errors.
+
+## Opium Malice
+
+The [project history](opium-malice-devlog.md) separates the terminal, Godot and Windows graphics results. Each test covers a specific build. The complete dungeon and save-resume walkthrough still needs a recorded playthrough.

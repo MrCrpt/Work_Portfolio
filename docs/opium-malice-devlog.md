@@ -14,6 +14,18 @@
 | August 2026 | Worked through a Windows C++/Raylib build path and packaged a v0.1.4 toolchain update. The earlier build log reached C++ compilation before failing in Windows resource linking. | Build records and v0.1.4 package record; a post-fix Windows playthrough is not verified |
 | August 2026 | Developed a standalone story reference and explored sprite and item-sheet production. Preserving approved silhouettes and layouts took priority over broadly redrawing assets. | Story and art production records; assets are not distributed here |
 
+## August 10, 2026 · Three working builds
+
+The Windows build report records three separate runs. The earlier Raylib linker failure belongs to a different build.
+
+| Build | Verified result |
+| --- | --- |
+| Terminal 1.0.0 | The Windows release built, passed its self-test and scripted run, and cleared the package checks. A live launch and normal shutdown were recorded. |
+| Godot | The main scene loaded, the script self-test passed, and three distinct room views rendered at 1280 × 800. The project also opened and closed in a live test. |
+| Windows Forms and GDI | A startup fix corrected the order of window initialization. The development and packaged builds both opened and closed normally. The automated gameplay loop and package checks passed. |
+
+The terminal release notes describe four classes and deterministic generation through floor 10,000. The recorded checks cover a sample of gameplay. Full-depth playtesting remains unverified.
+
 ## What I’d show next
 
-A short Windows demonstration that goes from character creation to the first dungeon encounter, returns to town, then closes and resumes from a save. That would show the loop working end to end, rather than treating a packaged build or a design document as a finished game.
+The next walkthrough should show one character leaving town, finishing an encounter, returning with loot and resuming the same save after a restart.

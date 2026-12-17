@@ -12,6 +12,10 @@ The [itch.io listing](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-a
 
 The terminal build is separate from the 2D/3D concepts. Online multiplayer is not part of this download.
 
+## Earlier build checks
+
+The V10.1 test report records a successful return from a declined trade and a passing profession job test. It also confirms that add-ons with duplicate identifiers were counted once. The V10.1.13 release notes document the removal of redundant package folders.
+
 ## What changed
 
 | Area | Result |
