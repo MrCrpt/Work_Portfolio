@@ -23,6 +23,8 @@ The first playable focuses on one loop: leave town, descend into the dungeon, br
 - **[Profaintane Realm OS + BT Lotus](docs/realm-lotus-milestones.md)** — A Windows-hosted desktop with an offline AI co-pilot. The separate native OS has booted in a VM.
 - **[Forge Command Center](docs/developer-tools.md#opiummalice-forge-command-center--july-2026)** — A Windows-first C# prototype for finding, checking, and organizing development projects.
 
+- **[Profaintane Zomboid Workbench](docs/zomboid-workbench.md)** — A private Windows companion for pre-launch mod checks, Steam dependency assistance, and verified world backups.
+
 [Development timeline](docs/development-timeline.md)
 
 This repository contains project notes and public references, not playable builds or source archives.
