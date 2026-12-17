@@ -1,0 +1,25 @@
+# Developer tools and playable prototypes
+
+[← Portfolio home](../README.md) · [Development timeline](development-timeline.md)
+
+## OpiumMalice Forge Command Center · July 2026
+
+**Why:** A growing game workspace needed a way to find projects, tell development tracks apart, and flag cleanup candidates without moving files automatically.
+
+**What was packaged:** A Windows-first C# desktop prototype with project discovery, inventory, build profiles, validation, backup support and an audit trail. The package report records syntax and configuration checks plus archive integrity validation. It does **not** establish successful Windows compilation or a full desktop test.
+
+**Next proof:** Compile and run it against a sample workspace, review a sorting recommendation, and verify that the source project stays unchanged.
+
+## Abyssal Reliquary · December 2026
+
+**Why:** Keep a playable RPG as a behavioral reference while designing a separate 3D version.
+
+**What ran:** The Python terminal build V11.2.5 was reported launching, creating a character, reaching gameplay, and saving. The repair pass addressed map placement, quest rewards, inventory actions and add-on loading. Its report lists 21 regression groups passed and 2,500 map-generation seeds checked. Those checks do not cover the full campaign.
+
+**Separate 3D track:** Unity 6 and an over-the-shoulder camera were chosen as the direction for the remake. The terminal playtest is not proof of a playable Unity build.
+
+## BT Lotus Project Desk · December 2026
+
+**Why:** Recover a usable development workspace before trying to extend the assistant.
+
+**What was delivered:** A project organization toolkit and a subsequent Lotus Desktop 0.5.x repair pass. The local model test and shared launcher work led into the [Realm + Lotus hosted milestones](realm-lotus-milestones.md).
