@@ -1,43 +1,33 @@
 # Abyssal Reliquary: The Fall of Ashen Veil
 
-[← Work Portfolio](../../README.md) · [Spoiler-free field guide](abyssal-field-guide.md)
+[← Portfolio](../../README.md#games) · [Spoiler-free field guide](abyssal-field-guide.md)
 
-A dark-fantasy terminal RPG with a prologue, equipment and quest progression, and 13 realms. The Python terminal build is separate from the planned Unity adaptation.
+A keyboard-driven dark-fantasy RPG. Build a character, explore 13 realms, then return to town to turn what you found into better gear and skills.
 
-## December 17, 2026 · Terminal campaign repair
+## Current release
 
-I ran the main campaign from a fresh character to an ending on **Easy and Normal** using scripted gameplay. The runs used earned levels, gear and rewards, without admin boosts. Both cleared **13 of 13 realm bosses and all five main oaths**. Save/reload, all three side oaths and event-boss reporting were also checked; late-game side and event checks used separate QA checkpoints.
+**V11.2.5 · Terminal UI 4 · Offline single-player**
 
-| What the playtest found | What changed |
+The [itch.io listing](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo) has the Windows ZIP for users with access to the restricted page. Extract it and run `PLAY_WINDOWS.cmd` with Python 3.10 or later. This repo does not host the game.
+
+The terminal build is separate from the 2D/3D concepts. Online multiplayer is not part of this download.
+
+## What changed
+
+| Area | Result |
 | --- | --- |
-| Story bosses scaled so sharply with character level that grinding did not make the campaign reliably winnable. | Story bosses now scale by realm. Defeating one opens the next realm, while existing level-based access still works. |
-| Some phase bonuses compounded across phases. | Each phase now applies its modifier to the boss's original stats. |
-| The Easy selection fell back to Normal, and invalid keys could trigger default actions. | Easy is respected. Invalid keys in movement, action, quest, combat and save menus no longer trigger unintended actions. |
-| One event-boss victory could create duplicate claim reports. | Each victory now creates one report, with a unique filename. |
+| **Interface** | Compact terminals show status, the current oath, and the local map. Wider terminals have room for more detail. The keyboard guide shows the keys that actually work. |
+| **Progression** | Story bosses scale by realm instead of following the player's level. First-time wins open the next realm and award one-time experience. Boss phases no longer compound stat boosts. |
+| **Combat and gear** | Armor HP and mana bonuses persist correctly through save/load. Canceled or unavailable actions no longer give the opponent a free turn. |
+| **Reliability** | Fixed landmarks stay in place, damaged saves are handled without being overwritten, all 47 bundled DLC definitions load, and event victories generate one claim report each. |
 
-Earlier repairs still pass: protected map landmarks across 2,500 generated maps, malformed-save handling, quest and movement checks, and loading all 47 bundled DLC definitions.
+## What was tested
 
-## What remains
+Scripted runs from a fresh character reached a main ending on Easy and Normal, clearing all 13 realm bosses and five main oaths per run. They used earned gear and levels, not admin boosts. In one controlled Normal comparison, the pacing changes cut extra training fights from **907 to 4**; that number describes the test route, not every player's run.
 
-The main story is finishable, but the late-game difficulty spikes still warrant another balance pass. The scripted Normal run needed substantial training. This was not a completionist run: alternate endings, every DLC quest and native Windows launch remain unverified.
+Targeted tests also covered save/reload, compact and wide terminal layouts, and fixed landmarks across 2,500 map seeds. Native Windows launch, the highest difficulties, all alternate endings, and every optional DLC quest are not fully verified.
 
-This page is a development report. It does not distribute source code, builds, saves or raw logs.
+## Related pages
 
-## Release Polish 3 · Player experience pass
-
-The campaign was finishable after Repair 2, but finishing it still meant repeating the same fights for too long. A first victory over a realm boss now grants one-time campaign experience. The reward helps close the gap before the next realm without increasing repeat boss rewards.
-
-| Area | Improvement |
-| --- | --- |
-| **Pacing** | One-time story boss rewards help keep the campaign moving. A controlled before/after Normal run went from 907 added training fights to 4. Other routes or player choices can differ. |
-| **Readability** | The dashboard adapts to terminal width. Smaller windows show vital stats, the current oath, and recent actions without the wide layout. |
-| **Character builds** | Equipment links directly to skills and stat points. Gear HP and Mana now carry through rest, combat, and save/load; equipping checks the level requirement. |
-| **Combat controls** | A canceled selection, empty potion menu, or unaffordable skill no longer gives the enemy a free turn. |
-
-**Verification:** Four fresh-character campaign runs (one Easy, three Normal) reached a main ending, clearing all 13 realm bosses and five main oaths in each run. Targeted regressions covered terminal widths, wide characters, equipment resource caps, save/reload, and combat menu behavior. Windows launch, higher difficulties, and exhaustive optional content remain separate QA work.
-
-## Terminal UI 4 · Single-player download
-
-The terminal layout now puts the local map beside character status and the active oath on common window widths. Smaller terminals stack the panels. The interface shows health and mana meters, accurate keyboard hints, and earned milestones. Plain output is available with `NO_COLOR`.
-
-The Windows launcher ZIP is available from the [itch.io listing](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo) for people who already have access to that restricted page. It requires Python 3.10 or newer. Both scripted main campaign routes still passed after the interface changes. The download remains **offline single-player**.
+- [Spoiler-free character options, NPCs, and early missions](abyssal-field-guide.md)
+- [Portfolio development timeline](../development-timeline.md)
