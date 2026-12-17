@@ -39,9 +39,9 @@ The Phase 3 changelog records storage and identity working together under the sa
 
 The [phase history](delta4bravo.md) follows those checks through phase 16 and explains why phase 17 remained blocked.
 
-## monarh · July 13, 2026
+## monarh
 
-Nine Windows C++ release targets built and all nine CTest cases passed. A separate review checked the syntax of 29 Python files. The desktop test opened a node editor with seven nodes and six connections. The v0.3 package passed verification and a simulation run. The syntax, interface and simulation checks each covered a different part of the tool.
+**FPV drone project. Details redacted.**
 
 ## Game performance recorder · December 17, 2026
 
