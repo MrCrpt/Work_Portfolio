@@ -1,27 +1,22 @@
-# Work Portfolio
+# MrCrpt · Work Portfolio
 
-## Profaintane Realm OS + BT Lotus
+![MrCrpt development log: systems, developer tools, and game prototypes](assets/portfolio-header.svg)
 
-**A Windows-hosted desktop and an offline AI co-pilot, with a separate native OS in development.**
+I build desktop systems, local AI tools, and game prototypes. This portfolio follows the work from early design decisions through the builds and tests that came out of them.
 
-Profaintane Realm started as a desktop and systems project built around a simple rule: the user stays in control. BT Lotus grew alongside it as a co-pilot that can explain what the system is doing without taking over. The two now launch together in the Windows-hosted prototype.
+**[Development timeline](docs/development-timeline.md)** · **[Realm + Lotus](docs/realm-lotus-milestones.md)** · **[Opium Malice](docs/opium-malice-devlog.md)** · **[Developer tools](docs/developer-tools.md)**
 
-### Current build · December 17, 2026
+## Featured work
 
-| Track | Status | What it shows |
+| Project | What it does | Latest documented milestone |
 | --- | --- | --- |
-| **Realm + Lotus on Windows** | **Hosted 0.9.0 · tested locally** | Armor desktop, conventional sign-in, local Qwen3 8B chat, spoken briefings, reminders, and live system monitoring. |
-| **Native Realm OS** | **Development image · VM boot tested** | A separate bootable OS track. Physical boot and native Lotus conversations are not yet verified. |
-| **Offline reference library** | **Planning** | Canada-first maps and references, with searchable material and source tracking. |
+| **[Profaintane Realm OS + BT Lotus](docs/realm-lotus-milestones.md)** | A Windows-hosted desktop and offline AI co-pilot, with a separate native OS track. | **Hosted 0.9.0:** local Qwen3 8B chat, spoken briefings, reminders, and hardware monitoring. Native boot was tested in a VM. |
+| **[Opium Malice](docs/opium-malice-devlog.md)** | A retro single-player dungeon RPG built around the loop from town to dungeon and back. | **Windows/Raylib prototype:** first-playable scope defined and a v0.1.4 toolchain update packaged. A full Windows playthrough is not verified. |
+| **[Forge Command Center](docs/developer-tools.md)** | A C# workspace tool for discovering, validating, and organizing game projects without moving files automatically. | **v1.0.0 package:** source syntax, configuration and archive checks reported; Windows compilation not verified. |
+| **[Abyssal Reliquary](docs/developer-tools.md)** | A dark-fantasy RPG with a playable terminal prototype and a separate Unity 6 direction. | **Terminal V11.2.5:** launch, character creation and save tested; Unity build not claimed. |
 
-> The 0.9.0 build report records 121 automated tests, 14 hosted integration checks, and successful offline model conversations.
+## What’s next
 
-### Milestones at a glance
+The next useful proof is a short, repeatable demo: launch Realm and Lotus from cold, get a spoken briefing with networking off, and ask a follow-up. For Opium Malice, it’s a full Windows dungeon run that can be saved and resumed.
 
-**May 2026:** Armor desktop and native boot work separate into two tracks.  
-**August 2026:** Lotus design and browser experiments establish the assistant’s observe-and-suggest role.  
-**December 2026:** Desktop recovery and local model testing lead to a shared Realm + Lotus launcher, then the 0.9.0 build.
-
-**Next:** Run a repeatable offline demo from launch through a spoken briefing and follow-up, then verify controlled local document editing.
-
-[Read the full timeline, verification notes, and roadmap →](docs/realm-lotus-milestones.md)
+This is a public development log. It shows progress and verification notes; it does not distribute project source or build archives.
