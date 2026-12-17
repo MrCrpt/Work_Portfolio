@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img">
+<title>MrCrpt Work Portfolio</title>
+<desc>Gold and red circuit motif on charcoal, with the subtitle Systems, developer tools, and game prototypes.</desc>
+<defs>
+  <linearGradient id="bg"><stop stop-color="#141315"/><stop offset="1" stop-color="#24181a"/></linearGradient>
+  <linearGradient id="metal"><stop stop-color="#ffd390"/><stop offset="1" stop-color="#c07c42"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#d7a867" stroke-opacity=".10"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="#755345" stroke-width="2"/>
+<rect x="22" y="22" width="1156" height="256" rx="12" fill="url(#grid)" stroke="#634639"/>
+<path d="M55 64h104m-104 0v29m1090 141h-104m104 0v-29" fill="none" stroke="#d39e62" stroke-width="2"/>
+<g font-family="Consolas,monospace"><text x="68" y="102" fill="#ecc384" font-size="22" letter-spacing="5">MRCRPT / DEVELOPMENT LOG</text><text x="70" y="230" fill="#dfbfa3" font-size="22" letter-spacing="1">SYSTEMS / DEVELOPER TOOLS / GAME PROTOTYPES</text></g>
+<text x="65" y="180" fill="#fff2df" font-family="system-ui,sans-serif" font-weight="700" font-size="67">Work Portfolio</text>
+<g transform="translate(1005 149)" fill="none" stroke="url(#metal)" stroke-width="2.5">
+<circle r="89" stroke-opacity=".3"/><circle r="74" stroke-dasharray="3 8" stroke-opacity=".7"/>
+<path d="M0 59C-73 39-76-8-66-30c35 4 55 22 66 53C11-8 31-26 66-30 76-8 73 39 0 59Z"/>
+<path d="M0 50C-40 15-24-26 0-54c24 28 40 69 0 104Z"/>
+<path d="M-37 65h74M-22 74h44" stroke-opacity=".6"/>
+<circle cy="13" r="6" fill="#ee6f57" stroke="#ffab75"/>
+</g>
+</svg>
