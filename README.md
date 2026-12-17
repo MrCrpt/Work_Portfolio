@@ -26,7 +26,8 @@ The first playable follows a trip from town into the dungeon and back with loot.
 
 - **[Profaintane Realm OS + BT Lotus](docs/realm-lotus-milestones.md)** — A Windows-hosted desktop with an offline co-pilot, searchable atlas and tabbed draft editor. The separate native OS has booted in a VM.
 - **[Forge Command Center](docs/developer-tools.md#opiummalice-forge-command-center--july-2026)** — A Windows-first C# prototype for finding, checking, and organizing development projects.
-- **[Windows tools and systems](docs/developer-tools.md)** — Build and test results for AbyssalMaliceEngine Studio, OtoskhaValiumPrada and monarh.
+- **[Windows tools and systems](docs/developer-tools.md)** — Build and test results for AbyssalMaliceEngine Studio and OtoskhaValiumPrada.
+- **[monarh](docs/developer-tools.md#monarh)** — FPV drone project. Details redacted.
 - **[Delta4Bravo](docs/delta4bravo.md)** — Sixteen verified phases, from storage recovery to accessible displays, and the evidence still missing for release.
 - **[Profaintane Zomboid Workbench](docs/zomboid-workbench.md)** — A private Windows companion for pre-launch mod checks, Steam dependency assistance, and verified world backups.
 
