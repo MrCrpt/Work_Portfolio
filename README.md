@@ -1,24 +1,28 @@
-# MrCrpt
+# MrCrpt · Work Portfolio
 
-I build local AI tools, desktop systems, and games. This portfolio documents what runs today and what’s still a prototype.
+Local AI, desktop systems, and games. Each project page separates what’s playable or tested from what’s still in development.
 
 ## Games
 
 ### Abyssal Reliquary: The Fall of Ashen Veil
-A keyboard-driven dark-fantasy RPG. Explore 13 realms, build a character through skills and gear, and follow the story through main and side oaths.
+**Playable · Windows terminal RPG**
 
-[Development notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io listing](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
+Create a character, take your first oath, and descend through 13 realms. The offline single-player build has a responsive text UI and has been playtested from a fresh character to a main ending on Easy and Normal.
+
+[Project & playtest notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io download (restricted access)](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
 
 ### Opium Malice
-A retro dungeon RPG built around a simple loop: leave town, explore, bring back loot, and prepare for the next descent.
+**Prototype · Retro dungeon RPG**
 
-[Development log](docs/opium-malice-devlog.md)
+The first playable focuses on one loop: leave town, descend into the dungeon, bring back loot, and save your progress. Windows/Raylib build work is documented; a full Windows playthrough is not yet verified.
 
-## Systems and tools
+[Opium Malice devlog](docs/opium-malice-devlog.md)
 
-- **[Profaintane Realm OS + BT Lotus](docs/realm-lotus-milestones.md):** A Windows-hosted desktop with an offline AI co-pilot. The native OS is a separate development build tested in a VM.
-- **[Forge Command Center](docs/developer-tools.md):** A C# prototype for discovering and organizing projects without moving files automatically.
+## Systems & developer tools
 
-[Full development timeline](docs/development-timeline.md)
+- **[Profaintane Realm OS + BT Lotus](docs/realm-lotus-milestones.md)** — A Windows-hosted desktop with an offline AI co-pilot. The separate native OS has booted in a VM.
+- **[Forge Command Center](docs/developer-tools.md#opiummalice-forge-command-center--july-2026)** — A Windows-first C# prototype for finding, checking, and organizing development projects.
 
-This repository contains project notes and public previews, not playable game files or source archives.
+[Development timeline](docs/development-timeline.md)
+
+This repository contains project notes and public references, not playable builds or source archives.
