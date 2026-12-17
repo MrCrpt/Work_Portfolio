@@ -1,29 +1,24 @@
-# MrCrpt · Work Portfolio
+# MrCrpt
 
-![MrCrpt development log: systems, developer tools, and game prototypes](assets/portfolio-header.svg)
+I build local AI tools, desktop systems, and games. This portfolio documents what runs today and what’s still a prototype.
 
-I build desktop systems, local AI tools, and game prototypes. This portfolio follows the work from early design decisions through the builds and tests that came out of them.
+## Games
 
-**[Development timeline](docs/development-timeline.md)** · **[Realm + Lotus](docs/realm-lotus-milestones.md)** · **[Opium Malice](docs/opium-malice-devlog.md)** · **[Developer tools](docs/developer-tools.md)**
+### Abyssal Reliquary: The Fall of Ashen Veil
+A keyboard-driven dark-fantasy RPG. Explore 13 realms, build a character through skills and gear, and follow the story through main and side oaths.
 
-## Featured work
+[Development notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io listing](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
 
-| Project | What it does | Latest documented milestone |
-| --- | --- | --- |
-| **[Profaintane Realm OS + BT Lotus](docs/realm-lotus-milestones.md)** | A Windows-hosted desktop and offline AI co-pilot, with a separate native OS track. | **Hosted 0.9.0:** local Qwen3 8B chat, spoken briefings, reminders, and hardware monitoring. Native boot was tested in a VM. |
-| **[Opium Malice](docs/opium-malice-devlog.md)** | A retro single-player dungeon RPG built around the loop from town to dungeon and back. | **Windows/Raylib prototype:** first-playable scope defined and a v0.1.4 toolchain update packaged. A full Windows playthrough is not verified. |
-| **[Forge Command Center](docs/developer-tools.md)** | A C# workspace tool for discovering, validating, and organizing game projects without moving files automatically. | **v1.0.0 package:** source syntax, configuration and archive checks reported; Windows compilation not verified. |
-| **[Abyssal Reliquary](docs/games/abyssal-reliquary.md)** | A dark-fantasy RPG with a playable terminal prototype and a separate Unity 6 direction. | **Terminal V11.2.5:** 13 realm bosses and one main ending tested on Easy and Normal; Unity build not claimed. |
+### Opium Malice
+A retro dungeon RPG built around a simple loop: leave town, explore, bring back loot, and prepare for the next descent.
 
-## Games I’ve Made
+[Development log](docs/opium-malice-devlog.md)
 
-| Game | Latest public milestone |
-| --- | --- |
-| **[Abyssal Reliquary: The Fall of Ashen Veil](docs/games/abyssal-reliquary.md)** | Terminal campaign playtested on Easy and Normal, then polished for pacing and readability. [Spoiler-free field guide](docs/games/abyssal-field-guide.md). |
-| **[Opium Malice](docs/opium-malice-devlog.md)** | Retro dungeon RPG prototype with a defined first-playable loop and a packaged Windows/Raylib toolchain update. |
+## Systems and tools
 
-## What’s next
+- **[Profaintane Realm OS + BT Lotus](docs/realm-lotus-milestones.md):** A Windows-hosted desktop with an offline AI co-pilot. The native OS is a separate development build tested in a VM.
+- **[Forge Command Center](docs/developer-tools.md):** A C# prototype for discovering and organizing projects without moving files automatically.
 
-The next useful proof is a short, repeatable demo: launch Realm and Lotus from cold, get a spoken briefing with networking off, and ask a follow-up. For Opium Malice, it’s a full Windows dungeon run that can be saved and resumed.
+[Full development timeline](docs/development-timeline.md)
 
-This is a public development log. It shows progress and verification notes; it does not distribute project source or build archives.
+This repository contains project notes and public previews, not playable game files or source archives.
