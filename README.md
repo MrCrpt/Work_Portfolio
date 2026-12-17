@@ -19,7 +19,7 @@ I build desktop systems, local AI tools, and game prototypes. This portfolio fol
 
 | Game | Latest public milestone |
 | --- | --- |
-| **[Abyssal Reliquary: The Fall of Ashen Veil](docs/games/abyssal-reliquary.md)** | Terminal campaign repaired and tested from character creation to a main ending on Easy and Normal. See the playtest report for what changed and what's still untested. |
+| **[Abyssal Reliquary: The Fall of Ashen Veil](docs/games/abyssal-reliquary.md)** | Terminal campaign playtested on Easy and Normal, then polished for pacing and readability. [Spoiler-free field guide](docs/games/abyssal-field-guide.md). |
 | **[Opium Malice](docs/opium-malice-devlog.md)** | Retro dungeon RPG prototype with a defined first-playable loop and a packaged Windows/Raylib toolchain update. |
 
 ## What’s next
