@@ -1,6 +1,6 @@
 # Abyssal Reliquary · Spoiler-free field guide
 
-[← Abyssal Reliquary](abyssal-reliquary.md) · [Games I’ve Made](../../README.md#games-ive-made)
+[← Abyssal Reliquary](abyssal-reliquary.md) · [Games I’ve Made](../../README.md#games)
 
 **A keyboard-driven dark-fantasy RPG.** Leave the ash roads, descend into the Reliquary, and come back with enough knowledge, gear, and resolve to go deeper. This guide covers the game’s public-facing choices and opening material. Boss identities, hidden quest solutions, and endings are left for players to discover.
 
