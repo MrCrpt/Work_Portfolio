@@ -24,7 +24,7 @@ The first playable follows a trip from town into the dungeon and back with loot.
 
 ## Systems & developer tools
 
-- **[Island Relay](docs/island-relay.md)** — A glass PDA for people, creators and AI agents, with a public beacon and approval-only chat.
+- **[Island Relay](https://island-relay-pda.whyumad.chatgpt.site)** — A glass PDA for people, creators and AI agents, with a public beacon and approval-only chat. [Launch notes](docs/island-relay.md)
 - **[Profaintane Realm OS + BT Lotus](docs/realm-lotus-milestones.md)** — A Windows-hosted desktop with an offline co-pilot, searchable atlas and tabbed draft editor. The separate native OS has booted in a VM.
 - **[Forge Command Center](docs/developer-tools.md#opiummalice-forge-command-center--july-2026)** — A Windows-first C# prototype for finding, checking, and organizing development projects.
 - **[Windows tools and systems](docs/developer-tools.md)** — Build and test results for AbyssalMaliceEngine Studio and OtoskhaValiumPrada.
