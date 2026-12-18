@@ -36,7 +36,7 @@ The earliest build milestone documented here is April 2026. Dates refer to recor
 
 ## Restoring the Windows build · December 17, 2026
 
-A restored working copy reached the Windows sign-in screen and passed **123 automated tests across 18 suites**. All eight shell routes opened, refreshed and returned home. The 14 hosted checks included handling missing knowledge, a broken audit trail and denied operations. The desktop test signed in with a temporary account, retrieved an offline passage, opened multiple drafts and checked the editor after locking. The local speech and language-model tests have their own recorded results. A live microphone conversation still needs a separate demonstration.
+A restored working copy reached the Windows sign-in screen and passed **123 automated tests across 18 suites**. All eight shell routes opened, refreshed and returned home. The 14 hosted checks included handling missing knowledge, a broken audit trail and denied operations. The desktop test signed in with a temporary account, retrieved an offline passage, opened multiple drafts and checked the editor after locking. A separate smoke test generated a spoken phrase and ran it through local speech recognition. The local model also generated a short inventory note, and the desktop locked successfully afterward. This used generated audio, not a live microphone and speaker conversation.
 
 ## Next milestones
 
