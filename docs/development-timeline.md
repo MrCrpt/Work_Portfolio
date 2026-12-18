@@ -24,6 +24,9 @@ This is a dated account of the work I can document, not a reconstructed Git hist
 | December 2026 | [Project Desk and hosted recovery](developer-tools.md#bt-lotus-project-desk--december-2026) | Reorganized the workspace, repaired Lotus Desktop, and tested local inference. |
 | December 17, 2026 | [Realm + Lotus 0.9.0](realm-lotus-milestones.md) | Reported working Windows prototype with offline chat and spoken briefings; native boot verified separately in a VM. |
 | December 17, 2026 | [Realm + Lotus 1.0.0](realm-lotus-milestones.md) | Verified local reference lookup, tabbed editing, draft persistence and access recovery. |
+| December 17, 2026 | [Opium Malice 1.4.0](opium-malice-devlog.md#december-17-2026--terminal-release-140) | Released the single-player terminal edition on itch.io; three scripted runs each cleared floor 10,000. |
+| December 17, 2026 | [Zomboid Workbench 0.1.2](zomboid-workbench.md#012--workshop-cleanup) | Checked scoped local Workshop cleanup on test folders; unsubscribing remains a separate Steam action. |
+| December 17, 2026 | [LeadDesk](https://profaintaneleaddesk.wordpress.com/) | Moved the public site to WordPress, verified a browser-based inquiry submission, and took the prior public app offline without deleting it. |
 
 ## Next evidence to capture
 
