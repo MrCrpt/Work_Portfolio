@@ -37,3 +37,7 @@ The 1.0.0 release matched a 14-file manifest and passed a second check after ext
 The single-player terminal edition was released on [itch.io](https://whyumadbro.itch.io/opium-malice-dungeon-of-10000-souls). Three scripted runs each cleared floor 10,000. These runs go beyond the August floor-boundary check, but they are not three manual Windows playthroughs. The Godot and Windows graphics prototypes were separate builds and did not inherit this verification.
 
 **Next evidence:** Record a manual Windows run from town to the dungeon and resume the same save after restarting.
+
+## December 18, 2026 · Storefront and free encounter
+
+[Visit the Opium Malice storefront](https://opium-malice.whyumad.chatgpt.site/) for actual terminal screenshots and a short standalone browser encounter. The encounter is a separate preview, not the full game. Purchases and the Windows download are handled by the existing itch.io listing.
