@@ -4,6 +4,11 @@
 
 Workbench checks a mod loadout before the game starts, then helps players track down anything missing. It is a separate desktop utility, not an in-game UI replacement, and is not affiliated with The Indie Stone.
 
+## 0.1.2 · Workshop cleanup
+
+- The preview can remove the matching local Workshop folder after an explicit confirmation. It sends players to Steam to unsubscribe; it does not unsubscribe for them.
+- The removal path was checked on disposable folders. It has not been verified against a live Steam library. The executable remains a private preview.
+
 ## 0.1.1 · Workshop dependency assistance
 
 - The load plan identifies missing Mod IDs and lists each installed mod that requires them, including transitive requirements.
