@@ -12,11 +12,11 @@ Create a character, take your first oath, and descend through 13 realms. The off
 [Project & playtest notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io download (restricted access)](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
 
 ### Opium Malice
-**Windows prototypes · Retro dungeon RPG**
+**Released · Single-player terminal RPG**
 
-The first playable follows a trip from town into the dungeon and back with loot. The terminal, Godot and Windows graphics builds passed separate launch checks. A full save-and-resume playthrough remains unverified.
+Head from town into the dungeon, then return with loot to gear up for another descent. The 1.4.0 terminal release cleared floor 10,000 in three scripted runs. The Godot and Windows graphics prototypes are separate builds.
 
-[Opium Malice devlog](docs/opium-malice-devlog.md)
+[Play on itch.io](https://whyumadbro.itch.io/opium-malice-dungeon-of-10000-souls) · [Development log](docs/opium-malice-devlog.md)
 
 ### Other tested prototypes
 
@@ -31,6 +31,10 @@ The first playable follows a trip from town into the dungeon and back with loot.
 - **[monarh](docs/developer-tools.md#monarh)** — FPV drone project. Details redacted.
 - **[Delta4Bravo](docs/delta4bravo.md)** — Sixteen verified phases, from storage recovery to accessible displays, and the evidence still missing for release.
 - **[Profaintane Zomboid Workbench](docs/zomboid-workbench.md)** — A private Windows companion for pre-launch mod checks, Steam dependency assistance, and verified world backups.
+
+## Web projects
+
+- **[Profaintane LeadDesk](https://profaintaneleaddesk.wordpress.com/)** — A WordPress site for small-business lead response audits, with a browser-based inquiry form and a dark theme.
 
 [Development timeline](docs/development-timeline.md)
 
