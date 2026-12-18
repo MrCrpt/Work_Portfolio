@@ -32,6 +32,8 @@ The 1.0.0 release matched a 14-file manifest and passed a second check after ext
 
 [More production checks across the games](game-production.md)
 
-## What I’d show next
+## December 17, 2026 · Terminal release 1.4.0
 
-The next walkthrough should show one character leaving town, finishing an encounter, returning with loot and resuming the same save after a restart.
+The single-player terminal edition was released on [itch.io](https://whyumadbro.itch.io/opium-malice-dungeon-of-10000-souls). Three scripted runs each cleared floor 10,000. These runs go beyond the August floor-boundary check, but they are not three manual Windows playthroughs. The Godot and Windows graphics prototypes were separate builds and did not inherit this verification.
+
+**Next evidence:** Record a manual Windows run from town to the dungeon and resume the same save after restarting.
