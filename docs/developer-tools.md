@@ -45,4 +45,4 @@ The [phase history](delta4bravo.md) follows those checks through phase 16 and ex
 
 ## Game performance recorder · December 17, 2026
 
-The Windows recorder samples processor load, memory use and NVIDIA sensor readings. A player can mark a slowdown and save the surrounding samples for comparison. A first run saved 63 samples and closed normally. An in-game capture is still needed to test whether a marked slowdown lines up with a resource limit.
+The Windows recorder samples processor load, memory use and NVIDIA sensor readings. A player can mark a slowdown and save the surrounding samples for comparison. A first run saved 63 samples and closed normally. A follow-up automated check confirmed that marking a slowdown shows recent peaks and saves the event. Neither test measured performance in an actual game; a live capture is still needed.
