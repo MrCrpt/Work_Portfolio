@@ -57,6 +57,16 @@ The native 32-bit BIOS image now has a separate desktop review build. It replace
 - The terminal now shows the last command's result without retaining its text. The live test verified both success and unknown-command outcomes on screen.
 - The native image still boots in legacy BIOS mode. Valid and corrupt read-only FAT32 fixtures were checked in separate emulated boots; physical hardware and BT-assisted file navigation remain unverified or unimplemented.
 
+### Kinetic interfaces: native R4 and Event Horizon
+
+**Native R4 — verified in QEMU 11.2.0.** The orbital tool grid is larger than R3's. In the 1024×768 guest, the motion remained inside the reviewed redraw area while the surrounding text stayed stable. Mouse selection of PageStats and IDE, pause and resume, real PageStats results, terminal outcomes, and the audited read-only FAT32 fixture passed. Selecting a node does not launch an external tool.
+
+![Actual native Profaintane R4 guest framebuffer showing the orbital tool grid](images/profaintane-r4-native-hud.png)
+
+**Event Horizon — Windows-hosted design preview.** This separate Qt visual study combines a faceted neon-pink lotus with orbital navigation and a metadata inspector. Mouse and keyboard selection, filtering, reduced motion, and compact layout passed preview checks. It uses synthetic records. It is not connected to an owner session, does not execute commands, and does not replace the BT launcher.
+
+![Event Horizon Windows-hosted design preview with its faceted lotus and demo inspector](images/event-horizon-hosted-preview.png)
+
 ## Next milestones
 
 - [ ] **Repeatable offline demo:** Cold-launch Realm and Lotus, sign in, ask for a spoken system briefing, then ask a follow-up with networking off. Record what works and what still needs hardware testing.
