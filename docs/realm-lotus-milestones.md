@@ -1,6 +1,6 @@
 # Profaintane Realm OS + BT Lotus: project history
 
-[← Portfolio home](../README.md) · Status snapshot: December 17, 2026
+[← Portfolio home](../README.md) · Status snapshot: December 19, 2026
 
 ## Where it started
 
@@ -37,6 +37,14 @@ The earliest build milestone documented here is April 2026. Dates refer to recor
 ## Restoring the Windows build · December 17, 2026
 
 A restored working copy reached the Windows sign-in screen and passed **123 automated tests across 18 suites**. All eight shell routes opened, refreshed and returned home. The 14 hosted checks included handling missing knowledge, a broken audit trail and denied operations. The desktop test signed in with a temporary account, retrieved an offline passage, opened multiple drafts and checked the editor after locking. A separate smoke test generated a spoken phrase and ran it through local speech recognition. The local model also generated a short inventory note, and the desktop locked successfully afterward. This used generated audio, not a live microphone and speaker conversation.
+
+## Native glass desktop and QEMU · December 19, 2026
+
+The native 32-bit BIOS image now has a separate desktop review build. It replaces stacked red frames with a graphite glass layout, fits headings inside their panels, and uses the same panel bounds for painting and pointer hit testing. It also reuses emblems from the original illustrated boot and Grom concepts.
+
+**Verified in QEMU 11.2.0:** the image booted to a 1024×768 guest framebuffer. Keyboard editing worked after the desktop handoff. The built-in PageStats tool mounted and ran, the audited read-only FAT32 fixture passed, and the terminal returned help. This is an offline VM test, not a physical-hardware, UEFI, or installer release. Terminal command results in this check were verified through the guest serial console.
+
+**Design direction, not a shipped feature:** a glass workspace whose moving nodes correspond to actual files and registered tools, with BT helping the user navigate through existing audited routes. The native candidate does not run the Windows-hosted BT model or expose the host filesystem.
 
 ## Next milestones
 
