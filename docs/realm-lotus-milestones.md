@@ -46,6 +46,17 @@ The native 32-bit BIOS image now has a separate desktop review build. It replace
 
 **Design direction, not a shipped feature:** a glass workspace whose moving nodes correspond to actual files and registered tools, with BT helping the user navigate through existing audited routes. The native candidate does not run the Windows-hosted BT model or expose the host filesystem.
 
+### Workspace R2: visible diagnostics
+
+![Actual QEMU guest framebuffer showing the R2 desktop, PageStats counters, and terminal result](images/profaintane-workspace-r2-qemu.png)
+
+*Captured from the actual 1024×768 guest in QEMU 11.2.0. The memory figures are one test run’s snapshot, not host measurements.*
+
+- The top authority banner was removed from the desktop. The change was visual only; policy remains visible in Insights and Core protections are unchanged.
+- PageStats now displays total, used, and free pages from the last audited status check. QEMU testing verified the card moved from idle to awaiting status, showed the recorded counters, and returned to idle after Stop.
+- The terminal now shows the last command's result without retaining its text. The live test verified both success and unknown-command outcomes on screen.
+- The native image still boots in legacy BIOS mode. Valid and corrupt read-only FAT32 fixtures were checked in separate emulated boots; physical hardware and BT-assisted file navigation remain unverified or unimplemented.
+
 ## Next milestones
 
 - [ ] **Repeatable offline demo:** Cold-launch Realm and Lotus, sign in, ask for a spoken system briefing, then ask a follow-up with networking off. Record what works and what still needs hardware testing.
