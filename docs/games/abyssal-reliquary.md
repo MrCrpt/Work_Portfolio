@@ -1,6 +1,6 @@
 # Abyssal Reliquary: The Fall of Ashen Veil
 
-[← Portfolio](../../README.md#games) · [Spoiler-free field guide](abyssal-field-guide.md)
+[← Portfolio](../../README.md#games) · [Spoiler-free field guide](abyssal-field-guide.md) · [3D screenshots & videos](abyssal-showcase.md)
 
 A keyboard-driven dark-fantasy RPG. Build a character, explore 13 realms, then return to town to turn what you found into better gear and skills.
 
@@ -10,7 +10,7 @@ A keyboard-driven dark-fantasy RPG. Build a character, explore 13 realms, then r
 
 The [itch.io listing](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo) has the Windows ZIP for users with access to the restricted page. Extract it and run `PLAY_WINDOWS.cmd` with Python 3.10 or later. This repo does not host the game.
 
-The terminal build is separate from the 2D/3D concepts. Online multiplayer is not part of this download.
+The terminal build is separate from **Black Tide**, the Godot 3D development preview. The [3D showcase](abyssal-showcase.md) collects screenshots, environment studies, and gameplay clips. The preview is not included in this download. Online multiplayer is not part of the terminal release.
 
 ## Earlier build checks
 
