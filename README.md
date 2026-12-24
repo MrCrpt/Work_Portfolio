@@ -5,11 +5,18 @@ Local AI, desktop systems, and games. Each project page separates what’s playa
 ## Games
 
 ### Abyssal Reliquary: The Fall of Ashen Veil
-**Playable Windows terminal RPG · Black Tide 3D development preview**
+**Playable Windows terminal RPG · Private Black Tide 3D Windows demo**
 
-Create a character, take your first oath, and descend through 13 realms in the offline terminal RPG. The separate Godot 3D preview shows the Crossing, realm gates, and early environments in development.
+Create a character, take your first oath, and descend through 13 realms in the offline terminal RPG. The separate Godot 3D build now has a verified main campaign path, expanded realm routes and a tested private Windows demo. It is not part of the terminal download.
 
 [3D screenshots & videos](docs/games/abyssal-showcase.md) · [Project & playtest notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io download (restricted access)](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
+
+### RUN!!! OR FIGHT
+**V14 · Private Windows development demo**
+
+Fast first-person gothic-horror action and Parkour, with seven offline modes, a 2.39 km timed course and 20 repeatable practice sections. The latest pass refines movement, visual feedback, menus and level detail. The integrated project passed 730 native automated assertions.
+
+[Development & playtest notes](docs/games/run-or-fight.md)
 
 ### Opium Malice
 **Released · Single-player terminal RPG**
