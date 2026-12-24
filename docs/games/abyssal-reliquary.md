@@ -2,9 +2,9 @@
 
 [← Portfolio](../../README.md#games) · [Spoiler-free field guide](abyssal-field-guide.md) · [3D screenshots & videos](abyssal-showcase.md)
 
-A keyboard-driven dark-fantasy RPG. Build a character, explore 13 realms, then return to town to turn what you found into better gear and skills.
+A dark-fantasy RPG about exploring thirteen realms, surviving encounters and shaping a character through choices, relics and progression. The original keyboard-driven terminal game and the newer Godot 3D development build are separate.
 
-## Current release
+## Current terminal release
 
 **V11.2.5 · Terminal UI 4 · Offline single-player**
 
@@ -12,11 +12,29 @@ The [itch.io listing](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-a
 
 The terminal build is separate from **Black Tide**, the Godot 3D development preview. The [3D showcase](abyssal-showcase.md) collects screenshots, environment studies, and gameplay clips. The preview is not included in this download. Online multiplayer is not part of the terminal release.
 
-## Earlier build checks
+## Black Tide · 3D development update (December 24, 2026)
+
+**Godot 4.8 · Private playable Windows development demo**
+
+The original full thirteen-realm world remains the foundation. Recent work expanded its connected geography and implemented more of the canonical campaign rather than replacing it with a smaller demo map.
+
+- A verified main campaign path reaches its conclusion through 145 recorded gameplay events and 17 physical gate transitions. Other endings and optional questlines are not fully verified.
+- Modernized menus, inventory, atlas and quick-use controls; adaptive common-hostile behavior reacts to observed player movement without altering boss or quest authority.
+- New outer routes extend Ophet and northern Venom Ossuary. The latter connects to the original terrain, has its own chart, and preserves a valid mainland return point for Continue and death recovery.
+- Three resistance passives gained actual gameplay effects, and an additional Last Lanterns memorial shelter was fitted into the existing world.
+- The original world terrain, established routes and personal saves were preserved.
+
+### Windows package verification
+
+The private Windows release executable successfully started. The exact packaged content passed **94 native checks** across resource loading (32), the playable opening and character creation (20), and the Venom route and save/death/Continue flow (42). The latter exercised nearly 598 m each way of physical traversal across the original terrain seam and connector without losing ground contact.
+
+This is a development build, not a public download or a commercially cleared release. Complete realm dressing, all alternative conclusions, remaining optional content, visual performance testing and licensing review are still outstanding. The existing [showcase](abyssal-showcase.md) contains earlier visual studies rather than screenshots of every new feature.
+
+## Earlier terminal build checks
 
 The V10.1 test report records a successful return from a declined trade and a passing profession job test. It also confirms that add-ons with duplicate identifiers were counted once. The V10.1.13 release notes document the removal of redundant package folders.
 
-## What changed
+## Terminal changes
 
 | Area | Result |
 | --- | --- |
@@ -25,7 +43,7 @@ The V10.1 test report records a successful return from a declined trade and a pa
 | **Combat and gear** | Armor HP and mana bonuses persist correctly through save/load. Canceled or unavailable actions no longer give the opponent a free turn. |
 | **Reliability** | Fixed landmarks stay in place, damaged saves are handled without being overwritten, all 47 bundled DLC definitions load, and event victories generate one claim report each. |
 
-## What was tested
+## Terminal tests
 
 Scripted runs from a fresh character reached a main ending on Easy and Normal, clearing all 13 realm bosses and five main oaths per run. They used earned gear and levels, not admin boosts. In one controlled Normal comparison, the pacing changes cut extra training fights from **907 to 4**; that number describes the test route, not every player's run.
 
