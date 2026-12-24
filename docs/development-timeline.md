@@ -28,9 +28,13 @@ This is a dated account of the work I can document, not a reconstructed Git hist
 | December 17, 2026 | [Zomboid Workbench 0.1.2](zomboid-workbench.md#012--workshop-cleanup) | Checked scoped local Workshop cleanup on test folders; unsubscribing remains a separate Steam action. |
 | December 17, 2026 | [LeadDesk](https://profaintaneleaddesk.wordpress.com/) | Moved the public site to WordPress, verified a browser-based inquiry submission, and took the prior public app offline without deleting it. |
 
+| December 24, 2026 | [Abyssal Reliquary · Black Tide](games/abyssal-reliquary.md#black-tide--3d-development-update-december-24-2026) | Expanded the original thirteen-realm world, tested an earned campaign path and new outer traversal, and verified a private Windows demo. |
+| December 24, 2026 | [RUN!!! OR FIGHT V14](games/run-or-fight.md) | Added full-section Parkour practice, improved movement and menus, resolved spawn issues, and verified a private Windows release package. |
+
 ## Next evidence to capture
 
 - **Realm + Lotus:** A cold launch, spoken briefing and follow-up with networking off.
 - **Opium Malice:** A Windows playthrough that exercises the first dungeon loop and resumes from a save.
 - **Forge:** A clean Windows compile and a demo on a sample workspace.
-- **Abyssal Reliquary:** A small playable Unity scene, clearly identified as separate from the terminal RPG.
+- **Abyssal Reliquary:** Manual visual and performance testing of the Godot Windows demo; remaining endings, optional quests and realm art.
+- **RUN!!! OR FIGHT:** Visual playtest of V14, complete campaign pacing, final art and online functionality.
