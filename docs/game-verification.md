@@ -4,6 +4,15 @@
 
 The [production notes](game-production.md) follow the earlier Windows Trilogy, the three Cold Relay prototypes and the artwork checks behind several builds.
 
+## December 24, 2026 · Private Windows game demos
+
+| Project | Automated verification |
+| --- | --- |
+| [Abyssal Reliquary: Black Tide](games/abyssal-reliquary.md#black-tide--3d-development-update-december-24-2026) | 94 native checks of the packaged resources, opening and physical traversal/save recovery, plus successful release executable startup. |
+| [RUN!!! OR FIGHT V14](games/run-or-fight.md) | 730 integrated native assertions across 21 tests; 33 additional release-runtime companion assertions; successful relocated release executable startup. |
+
+Both are private Windows development packages, not public releases. Automated checks establish the tested behaviors, not final graphics quality, every possible game path, or release readiness.
+
 ## Torrak
 
 On August 9, 2026, the first Windows build passed its self-test and a short runtime check after fixes to compilation and map loading. The August 10 report covers the twelfth milestone. A new content check ran alongside the build and runtime tests. The executable started from the project root and closed normally. The campaign work was still at the foundation stage.
