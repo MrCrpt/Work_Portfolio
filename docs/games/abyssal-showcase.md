@@ -2,7 +2,7 @@
 
 [← Portfolio](../../README.md#games) · [Game & playtest notes](abyssal-reliquary.md) · [Spoiler-free field guide](abyssal-field-guide.md)
 
-**December 2026 · Godot 3D development preview.** These images and videos show an in-development build, separate from the playable Windows terminal RPG. The 3D preview is not a public download.
+**December 2026 · Godot 3D development preview.** These images and videos document earlier in-development art and gameplay studies, separate from the playable Windows terminal RPG. A newer private Windows demo has since been verified; see the [December 24 development update](abyssal-reliquary.md#black-tide--3d-development-update-december-24-2026). The clips are not current-build proof, and the 3D game is not a public download.
 
 [![Vhaezhvar Crossing at dusk](../../assets/abyssal-reliquary/screenshots/crossing-at-dusk.jpg)](../../assets/abyssal-reliquary/screenshots/crossing-at-dusk.jpg)
 
