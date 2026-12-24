@@ -9,7 +9,7 @@ Local AI, desktop systems, and games. Each project page separates what’s playa
 
 Create a character, take your first oath, and descend through 13 realms in the offline terminal RPG. The separate Godot 3D build now has a verified main campaign path, expanded realm routes and a tested private Windows demo. It is not part of the terminal download.
 
-[3D screenshots & videos](docs/games/abyssal-showcase.md) · [Project & playtest notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io download (restricted access)](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
+[Expanded 3D gallery & videos](docs/games/abyssal-showcase.md#expanded-full-world-gallery) · [Project & playtest notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io download (restricted access)](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
 
 ### RUN!!! OR FIGHT
 **V14 · Private Windows development demo**

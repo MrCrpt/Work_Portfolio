@@ -23,7 +23,33 @@ Click a title for its MP4. These are silent web copies of the teaser, two Shorts
 | [The Relic Stirs](../../assets/abyssal-reliquary/videos/the-relic-stirs.mp4) | 9 sec | Vertical character cinematic. |
 | [Green Fog, Golden Halls](../../assets/abyssal-reliquary/videos/green-fog-golden-halls.mp4) | 23 sec | Vertical environmental tour of Venom Ossuary and Gilded Gut. |
 
-## In-engine screenshots
+## Expanded full-world gallery
+
+**18 additional actual Godot captures from the December 22, 2026 world and venue reviews.** These images show the larger range of settlements, lighting, terrain and smaller structures in development. Some retain earlier location labels and the review HUD. They are not captures of the December 24 packaged demo or a claim that world art is final. No bosses or ending scenes are shown. Click any image for its full-size web copy.
+
+### Settlements and realm arrivals
+
+| | | |
+| --- | --- | --- |
+| [![Haunted Capital — rain-lit outer district](../../assets/abyssal-reliquary/screenshots/full-world-review/haunted-capital-approach.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/haunted-capital-approach.jpg)<br>Haunted Capital — rain-lit outer district | [![Ember Psalm — furnace-colored avenues](../../assets/abyssal-reliquary/screenshots/full-world-review/ember-psalm.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/ember-psalm.jpg)<br>Ember Psalm — furnace-colored avenues | [![Mireglass Ward — low green light and settlement roads](../../assets/abyssal-reliquary/screenshots/full-world-review/mireglass-ward.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/mireglass-ward.jpg)<br>Mireglass Ward — low green light and settlement roads |
+| [![Crownfall Gate — rain and lantern-lit stone](../../assets/abyssal-reliquary/screenshots/full-world-review/crownfall-gate.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/crownfall-gate.jpg)<br>Crownfall Gate — rain and lantern-lit stone | [![Auric Banquet — gold-toned market streets](../../assets/abyssal-reliquary/screenshots/full-world-review/auric-banquet.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/auric-banquet.jpg)<br>Auric Banquet — gold-toned market streets | [![Gilded Gutters — darker lower district](../../assets/abyssal-reliquary/screenshots/full-world-review/gilded-gutters.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/gilded-gutters.jpg)<br>Gilded Gutters — darker lower district |
+| [![Ashen Wastes approach — dusty warm light](../../assets/abyssal-reliquary/screenshots/full-world-review/ash-wastes-arrival.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/ash-wastes-arrival.jpg)<br>Ashen Wastes approach — dusty warm light | [![Snow-covered arrival — pale light and stone paths](../../assets/abyssal-reliquary/screenshots/full-world-review/snow-district.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/snow-district.jpg)<br>Snow-covered arrival — pale light and stone paths | [![Astral arrival — cold luminous accents](../../assets/abyssal-reliquary/screenshots/full-world-review/astral-district.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/astral-district.jpg)<br>Astral arrival — cold luminous accents |
+| [![Anvilwake — ironwork and fiery light](../../assets/abyssal-reliquary/screenshots/full-world-review/anvilwake.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/anvilwake.jpg)<br>Anvilwake — ironwork and fiery light |  |  |
+
+### Side-area exploration
+
+| | | |
+| --- | --- | --- |
+| [![Stargrave Station — luminous pillars and an arrival tablet](../../assets/abyssal-reliquary/screenshots/full-world-review/stargrave-station.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/stargrave-station.jpg)<br>Stargrave Station — luminous pillars and an arrival tablet | [![Burnt Ruins — red sky and gothic arches](../../assets/abyssal-reliquary/screenshots/full-world-review/burnt-ruins.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/burnt-ruins.jpg)<br>Burnt Ruins — red sky and gothic arches | [![Mothmere — elevated waterfront crossings](../../assets/abyssal-reliquary/screenshots/full-world-review/mothmere-boardwalk.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/mothmere-boardwalk.jpg)<br>Mothmere — elevated waterfront crossings |
+
+### Smaller venues and northern highlands
+
+| | | |
+| --- | --- | --- |
+| [![Crossing charcoal yard — smaller fitted venue](../../assets/abyssal-reliquary/screenshots/full-world-review/charcoal-yard.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/charcoal-yard.jpg)<br>Crossing charcoal yard — smaller fitted venue | [![Ember Cut crossing — route-side architecture study](../../assets/abyssal-reliquary/screenshots/full-world-review/ember-cut-crossing.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/ember-cut-crossing.jpg)<br>Ember Cut crossing — route-side architecture study | [![Plankside Store — grounded wetland building](../../assets/abyssal-reliquary/screenshots/full-world-review/plankside-store.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/plankside-store.jpg)<br>Plankside Store — grounded wetland building |
+| [![Northern highlands — lookout approach and ramp](../../assets/abyssal-reliquary/screenshots/full-world-review/highland-lookout-approach.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/highland-lookout-approach.jpg)<br>Northern highlands — lookout approach and ramp | [![Northern highlands — brickwork and pointed arch from inside the lookout](../../assets/abyssal-reliquary/screenshots/full-world-review/highland-lookout-interior.jpg)](../../assets/abyssal-reliquary/screenshots/full-world-review/highland-lookout-interior.jpg)<br>Northern highlands — brickwork and pointed arch from inside the lookout |  |
+
+## Earlier in-engine screenshots
 
 ### Rain over Ribmarket Fen
 
