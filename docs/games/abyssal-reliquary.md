@@ -39,6 +39,8 @@ This is a development build, not a public download or a commercially cleared rel
 - An additional Venom Ossuary optional quest with ordered physical actions, an earned item, and durable progress. The combined source passed 39 native checks twice, including a 182 m grounded route.
 - The nine-file source update was integrated into the original full-world project rather than replacing its map.
 
+**December 25 continuation:** four more walk-in structures have been added to the existing Prismfall and Broken Ophet settlements. All four passed native doorway, floor, collision and road-to-interior checks (42 checks, 355 support samples). Two previously implemented optional quests in Venom Ossuary were also physically verified using real ordered interactions and persistence checks (27 and 30). The new source is merged; these additions are not yet part of the installed preview.
+
 The full-game direction remains thirteen realms, physically connected gates, distinct settlements and environments, and earned story and character progression. Most optional encounter designs and many side quests still need actual world integration. These are private development milestones, not completion of the entire game.
 
 ## Earlier terminal build checks
