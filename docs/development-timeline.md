@@ -32,7 +32,7 @@ This is a dated account of the work I can document, not a reconstructed Git hist
 | December 24, 2026 | [RUN!!! OR FIGHT V14](games/run-or-fight.md) | Added full-section Parkour practice, improved movement and menus, resolved spawn issues, and verified a private Windows release package. |
 
 | December 24–25, 2026 | [Black Tide](games/abyssal-reliquary.md) | Updated private Windows preview with distinct realm weather, two workshops and optional quest; subsequent Chainhold interiors and Venom quest merged into source. |
-| December 24–25, 2026 | [RUN!!! OR FIGHT V18/V19](games/run-or-fight.md) | Shipped a private development update with connected 2.4 km Parkour; merged the next campaign journal, Chapter 11 expansion and narrative presentation into source. |
+| December 24–25, 2026 | [RUN!!! OR FIGHT V18/V19](games/run-or-fight.md) | Shipped a private development update with connected 2.4 km Parkour; delivered the verified V19 private update with campaign journal, Chapter 11 expansion and narrative presentation. V20 source adds career history and Chapter 2 service rooms. |
 
 ## Next evidence to capture
 
@@ -40,4 +40,4 @@ This is a dated account of the work I can document, not a reconstructed Git hist
 - **Opium Malice:** A Windows playthrough that exercises the first dungeon loop and resumes from a save.
 - **Forge:** A clean Windows compile and a demo on a sample workspace.
 - **Abyssal Reliquary:** Manual visual and performance testing of the Godot Windows demo; remaining endings, optional quests and realm art.
-- **RUN!!! OR FIGHT:** Visual playtest of V18 and the next verified package, complete campaign pacing, final art and online functionality.
+- **RUN!!! OR FIGHT:** Visual playtest of V19 and the next verified package, complete campaign pacing, final art and online functionality.
