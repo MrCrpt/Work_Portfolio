@@ -21,6 +21,7 @@ Both are private Windows development packages, not public releases. Automated ch
 | [RUN!!! OR FIGHT V18](games/run-or-fight.md) | Private Windows launch, 68 installed-file checks, 56 release-runtime companion assertions; native suspended course traversal of 2,401 m and eight jumps. |
 | [RUN!!! OR FIGHT V19](games/run-or-fight.md) | Official private Windows startup; 597 targeted release-runtime companion checks, 68/68 installed payload checks. |
 | [RUN!!! OR FIGHT V20 source](games/run-or-fight.md) | 60 native career and save-compatibility assertions, plus 23 combined actual chapter checks and 4,659 map/collision assertions for the Chapter 2 expansion. Not in the V19 installed build. |
+| [RUN!!! OR FIGHT V21 source](games/run-or-fight.md) | 54 native Chapter 3 checks, 2,520 map/collision checks; 43 persistent timed-record checks across both completed courses and save compatibility. |
 | [Abyssal latest source](games/abyssal-reliquary.md) | Six additional settlement interiors, 63 checks and 533 support samples; two existing optional routes (57 checks) and a new physical investigation (30). Earlier quest regression 39/39. |
 
 These counts are separate verification suites on specific builds, not a cumulative percentage of game completion.
