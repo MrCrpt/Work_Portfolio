@@ -26,6 +26,8 @@ A fast first-person gothic-horror action game, with industrial arenas, short mov
 - The Chapter 11 level has two connected walk-in areas, using local artwork, with real route and gameplay checks. A 246 m native playthrough earned the required interactions and gate access.
 - All 16 implemented chapter openings and 50 map-linked evidence markers have narrative presentation; the source passed 458 presentation checks and 83 combined journal and chapter checks.
 
+**Next source work (December 25):** a career history displays the 20 most recent completed local results and nine earned milestones without awarding or inventing progression. It passed 60 native checks including an actual completed Endless run, three menu resolutions, verified save restoration and backward compatibility with the previous save reader/writer. The source is merged; this is a later change than V19.
+
 V19 is merged into the existing Godot project, but is not yet the installed Windows build. All 16 chapter routes are development foundations, not a demonstrated full-length polished campaign. The planned campaign duration is not a measured playtime.
 
 ## Earlier V14 playtest follow-up
