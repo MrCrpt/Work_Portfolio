@@ -12,9 +12,9 @@ Create a character, take your first oath, and descend through 13 realms in the o
 [Expanded 3D gallery & videos](docs/games/abyssal-showcase.md#expanded-full-world-gallery) · [Project & playtest notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io download (restricted access)](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
 
 ### RUN!!! OR FIGHT
-**V19 · Private Windows development demo · V20 development source**
+**V19 · Private Windows development demo · V20–V21 development source**
 
-Fast first-person gothic-horror action and Parkour, with seven offline modes, a connected 2.4 km suspended course, eight jump gaps and 20 repeatable practice sections. V19 is the tested private Windows package with campaign journal, Chapter 11 and narrative presentation. The next source pass adds connected Chapter 2 rooms and earned career history with backward-compatible saves.
+Fast first-person gothic-horror action and Parkour, with seven offline modes, a connected 2.4 km suspended course, eight jump gaps and 20 repeatable practice sections. V19 is the tested private Windows package with campaign journal, Chapter 11 and narrative presentation. The next source passes add connected Chapter 2 and 3 rooms, earned career history and persistent timed-mode personal bests with backward-compatible saves.
 
 [Development & playtest notes](docs/games/run-or-fight.md)
 
