@@ -30,6 +30,17 @@ The private Windows release executable successfully started. The exact packaged 
 
 This is a development build, not a public download or a commercially cleared release. Complete realm dressing, all alternative conclusions, remaining optional content, visual performance testing and licensing review are still outstanding. The existing [showcase](abyssal-showcase.md) contains earlier visual studies rather than screenshots of every new feature.
 
+## Latest development pass · December 24–25, 2026
+
+**Installed private Windows preview:** realm-specific weather and mist, the new Anvilscar workshop interiors and a new optional quest with two mutually exclusive choices. The updated package passed 26 additional native packaged checks and a Windows launch check; existing world data and personal saves are preserved.
+
+**Newer merged source (not in the installed preview yet):**
+- Two connected Chainhold interiors, with actual road-to-interior traversal, grounded thresholds, original local materials and collision.
+- An additional Venom Ossuary optional quest with ordered physical actions, an earned item, and durable progress. The combined source passed 39 native checks twice, including a 182 m grounded route.
+- The nine-file source update was integrated into the original full-world project rather than replacing its map.
+
+The full-game direction remains thirteen realms, physically connected gates, distinct settlements and environments, and earned story and character progression. Most optional encounter designs and many side quests still need actual world integration. These are private development milestones, not completion of the entire game.
+
 ## Earlier terminal build checks
 
 The V10.1 test report records a successful return from a declined trade and a passing profession job test. It also confirms that add-ons with duplicate identifiers were counted once. The V10.1.13 release notes document the removal of redundant package folders.
