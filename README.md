@@ -7,14 +7,14 @@ Local AI, desktop systems, and games. Each project page separates what’s playa
 ### Abyssal Reliquary: The Fall of Ashen Veil
 **Playable Windows terminal RPG · Private Black Tide 3D Windows demo**
 
-Create a character, take your first oath, and descend through 13 realms in the offline terminal RPG. The separate Godot 3D build has a verified main campaign path, expanded realm routes, distinct weather, walk-in workshops and additional optional quests. The updated private Windows demo is tested; further quest and settlement work is merged into development source, including four new walkable Prismfall and Broken Ophet structures. It is not part of the terminal download.
+Create a character, take your first oath, and descend through 13 realms in the offline terminal RPG. The separate Godot 3D build has a verified main campaign path, expanded realm routes, distinct weather, walk-in workshops and additional optional quests. The updated private Windows demo is tested; further quest and settlement work is merged into development source, including six new walkable Prismfall, Broken Ophet and Crownfall structures and a new investigation quest. It is not part of the terminal download.
 
 [Expanded 3D gallery & videos](docs/games/abyssal-showcase.md#expanded-full-world-gallery) · [Project & playtest notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io download (restricted access)](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
 
 ### RUN!!! OR FIGHT
-**V18 · Private Windows development demo · V19 development source**
+**V19 · Private Windows development demo · V20 development source**
 
-Fast first-person gothic-horror action and Parkour, with seven offline modes, a connected 2.4 km suspended course, eight jump gaps and 20 repeatable practice sections. V18 is the tested private Windows package; V19 expands the campaign journal, Chapter 11 and narrative presentation in the existing project. The next source pass adds earned career history with backward-compatible saves.
+Fast first-person gothic-horror action and Parkour, with seven offline modes, a connected 2.4 km suspended course, eight jump gaps and 20 repeatable practice sections. V19 is the tested private Windows package with campaign journal, Chapter 11 and narrative presentation. The next source pass adds connected Chapter 2 rooms and earned career history with backward-compatible saves.
 
 [Development & playtest notes](docs/games/run-or-fight.md)
 
