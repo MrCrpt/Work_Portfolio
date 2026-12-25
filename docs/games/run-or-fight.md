@@ -2,7 +2,7 @@
 
 [← Portfolio](../../README.md#games) · [Prototype checks](../game-verification.md) · [Development timeline](../development-timeline.md)
 
-**V19 private Windows development demo · V20 merged development source · Godot 4.8 · December 25, 2026**
+**V19 private Windows development demo · V20–V21 merged development source · Godot 4.8 · December 25, 2026**
 
 A fast first-person gothic-horror action game, with industrial arenas, short movement challenges, survival encounters and a separate campaign. The focus is responsive movement through connected spaces, not just a collection of isolated test rooms.
 
@@ -28,7 +28,7 @@ A fast first-person gothic-horror action game, with industrial arenas, short mov
 
 **V20 source work (December 25):** a career history displays the 20 most recent completed local results and nine earned milestones without awarding or inventing progression. It passed 60 native checks including an actual completed Endless run, three menu resolutions, verified save restoration and backward compatibility with the previous save reader/writer. The source is merged; this is a later change than V19. Chapter 2 also gained two connected service interiors built with local art and physical collision. A fresh native playthrough with the combined source earned the prior chapter handoff and first required Chapter 2 interaction, including a 206 m walk through both rooms (23/23 targeted checks).
 
-V19 has now been exported and installed as the private Windows build. Official Windows startup passed, and a release-runtime companion with matching production payload passed 597 targeted checks across the journal, Chapter 11, narrative presentation, Parkour, Chapter 1 and UI. All 68 installed payload files were verified. V20 changes are development source only. All 16 chapter routes are development foundations, not a demonstrated full-length polished campaign. The planned campaign duration is not a measured playtime.
+V19 has now been exported and installed as the private Windows build. Official Windows startup passed, and a release-runtime companion with matching production payload passed 597 targeted checks across the journal, Chapter 11, narrative presentation, Parkour, Chapter 1 and UI. All 68 installed payload files were verified. V20–V21 changes are development source only. V21 adds another connected level wing in Chapter 3 (54/54 actual chapter checks and 2,520 map checks) and persistent offline personal bests in Time Attack and Parkour. Both real courses were completed during 43 native record checks: 449 m/19 checkpoints and 2,401 m/20 checkpoints/eight jumps respectively. Practice, abandoned runs and duplicate receipts do not award a timed result. All 16 chapter routes are development foundations, not a demonstrated full-length polished campaign. The planned campaign duration is not a measured playtime.
 
 ## Earlier V14 playtest follow-up
 
