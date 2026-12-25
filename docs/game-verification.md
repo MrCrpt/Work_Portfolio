@@ -13,6 +13,16 @@ The [production notes](game-production.md) follow the earlier Windows Trilogy, t
 
 Both are private Windows development packages, not public releases. Automated checks establish the tested behaviors, not final graphics quality, every possible game path, or release readiness.
 
+## December 24–25, 2026 · Later package and source checks
+
+| Project | Verified scope |
+| --- | --- |
+| [Abyssal Reliquary: Black Tide](games/abyssal-reliquary.md) | Updated private Windows launch and 26 native packaged checks; newer Chainhold source: 21 native checks and 177 ground support samples; separate optional quest: 39 native checks twice, including combined source. |
+| [RUN!!! OR FIGHT V18](games/run-or-fight.md) | Private Windows launch, 68 installed-file checks, 56 release-runtime companion assertions; native suspended course traversal of 2,401 m and eight jumps. |
+| [RUN!!! OR FIGHT V19 source](games/run-or-fight.md) | 83 integrated native checks of journal and campaign play, plus 458 checks across 16 chapter title cards and 50 map-linked markers. Not the installed package yet. |
+
+These counts are separate verification suites on specific builds, not a cumulative percentage of game completion.
+
 ## Torrak
 
 On August 9, 2026, the first Windows build passed its self-test and a short runtime check after fixes to compilation and map loading. The August 10 report covers the twelfth milestone. A new content check ran alongside the build and runtime tests. The executable started from the project root and closed normally. The campaign work was still at the foundation stage.
