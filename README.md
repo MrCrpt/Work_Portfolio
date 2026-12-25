@@ -7,14 +7,14 @@ Local AI, desktop systems, and games. Each project page separates what’s playa
 ### Abyssal Reliquary: The Fall of Ashen Veil
 **Playable Windows terminal RPG · Private Black Tide 3D Windows demo**
 
-Create a character, take your first oath, and descend through 13 realms in the offline terminal RPG. The separate Godot 3D build now has a verified main campaign path, expanded realm routes and a tested private Windows demo. It is not part of the terminal download.
+Create a character, take your first oath, and descend through 13 realms in the offline terminal RPG. The separate Godot 3D build has a verified main campaign path, expanded realm routes, distinct weather, walk-in workshops and additional optional quests. The updated private Windows demo is tested; further quest and settlement work is merged into development source. It is not part of the terminal download.
 
 [Expanded 3D gallery & videos](docs/games/abyssal-showcase.md#expanded-full-world-gallery) · [Project & playtest notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io download (restricted access)](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
 
 ### RUN!!! OR FIGHT
-**V14 · Private Windows development demo**
+**V18 · Private Windows development demo · V19 development source**
 
-Fast first-person gothic-horror action and Parkour, with seven offline modes, a 2.39 km timed course and 20 repeatable practice sections. The latest pass refines movement, visual feedback, menus and level detail. The integrated project passed 730 native automated assertions.
+Fast first-person gothic-horror action and Parkour, with seven offline modes, a connected 2.4 km suspended course, eight jump gaps and 20 repeatable practice sections. V18 is the tested private Windows package; V19 expands the campaign journal, Chapter 11 and narrative presentation in the existing project.
 
 [Development & playtest notes](docs/games/run-or-fight.md)
 
@@ -28,6 +28,8 @@ Head from town into the dungeon, then return with loot to gear up for another de
 ### Other tested prototypes
 
 [Torrak, Operation Cold Relay and MenaceBox](docs/game-verification.md) have recorded build, gameplay or rendering checks. [Production notes](docs/game-production.md) trace how three MenaceBox games made it into the Windows package, how Cold Relay evolved across engines, and how the art was checked.
+
+Latest game development update: **December 25, 2026**. Both games are still in active full-game development; the private previews are not retail releases. [What has actually been verified](docs/game-verification.md).
 
 ## Systems & developer tools
 
