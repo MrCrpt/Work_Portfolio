@@ -7,7 +7,7 @@ Local AI, desktop systems, and games. Each project page separates what’s playa
 ### Abyssal Reliquary: The Fall of Ashen Veil
 **Playable Windows terminal RPG · Private Black Tide 3D Windows demo**
 
-Create a character, take your first oath, and descend through 13 realms in the offline terminal RPG. The separate Godot 3D build has a verified main campaign path, expanded realm routes, distinct weather, walk-in workshops and additional optional quests. The updated private Windows demo is tested; further quest and settlement work is merged into development source, including six new walkable Prismfall, Broken Ophet and Crownfall structures and a new investigation quest. It is not part of the terminal download.
+Create a character, take your first oath, and descend through 13 realms in the offline terminal RPG. The separate Godot 3D build has a verified main campaign path, expanded realm routes, distinct weather, walk-in workshops and additional optional quests. The updated private Windows demo is tested and includes Chainhold interiors and an additional Venom quest. Further quest and settlement work is merged into development source, including six new walkable Prismfall, Broken Ophet and Crownfall structures, visual refinements and a new investigation quest. It is not part of the terminal download.
 
 [Expanded 3D gallery & videos](docs/games/abyssal-showcase.md#expanded-full-world-gallery) · [Project & playtest notes](docs/games/abyssal-reliquary.md) · [Spoiler-free field guide](docs/games/abyssal-field-guide.md) · [itch.io download (restricted access)](https://whyumadbro.itch.io/abyssal-reliquary-the-fall-of-ashen-veil-sp-mmo)
 
